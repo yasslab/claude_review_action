@@ -55,12 +55,12 @@ inputs:
       Include only relevant sections. Skip a category when it has no items.
 
   model:
-    description: 'Specify model (default: Claude Opus 5)'
+    description: 'Specify model (default: Claude Opus 5.6)'
     required: false
     # 日付サフィックス付きスナップショット ID は retire 時に 404 になるため、
     # 日付なしエイリアスを指定する
-    default: 'claude-opus-5'
-    #default: 'claude-opus-4-8'  # 切り戻し先
+    default: 'claude-opus-5-6'
+    #default: 'claude-opus-5-5'  # 切り戻し先
 
   allowed_tools:
     description: 'Allow specific tools to exec'
